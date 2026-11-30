@@ -1,0 +1,9 @@
+.built-by-make_github_repo
+__pycache__/
+*.pyc
+.venv/
+venv/
+Working Papers/_build/
+.DS_Store
+Thumbs.db
+~$*

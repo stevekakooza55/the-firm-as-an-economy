@@ -1,0 +1,9 @@
+# Figures and numbers
+numpy>=1.24
+matplotlib>=3.7
+
+# Rebuilding the working papers (Working Papers/make_working_papers.py)
+markdown-it-py>=3.0
+mdit-py-plugins>=0.4
+pypandoc_binary>=1.13
+pypdf>=4.0
